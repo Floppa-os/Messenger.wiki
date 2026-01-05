@@ -43,7 +43,7 @@ Welcome to the messenger wiki!
 
 ## Как пользоваться
 <img width="999" height="688" alt="image" src="https://github.com/user-attachments/assets/12e61530-d3e0-45cc-8264-8f880d418e69" />
-### Откройте файл `npm install` для тестирования
+Откройте файл `npm install` для тестирования
 ### Отправка сообщений
 1. Внизу экрана есть поле «Введите сообщение...».
 2. Напишите текст и нажмите кнопку **«Отправить»**.
